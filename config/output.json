@@ -1,0 +1,29 @@
+{
+  "execution_status": "success",
+  "status_code": 200,
+  "message": "Vision Annotation Scheduler started successfully",
+  "error_code": null,
+  "error_message": null,
+
+  "service_output": {
+    "scheduler_status": "running",
+    "schedule_mode": "interval",
+    "scheduled_hours_utc": [5, 12, 21],
+    "next_scheduled_runs": [
+      "2026-02-12 12:00:00",
+      "2026-02-12 21:00:00",
+      "2026-02-13 05:00:00"
+    ],
+    "active_exchanges_discovered": 30
+  },
+
+  "output_kpis": {
+    "execution_time": 2.341,
+    "exchanges_subscribed": 30,
+    "frames_annotated": 0,
+    "frames_uploaded": 0,
+    "HIL-Send": 0,
+    "HIL-Received": 0,
+    "HIL-Pending": 0
+  }
+}

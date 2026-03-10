@@ -1,0 +1,61 @@
+<Package>
+	<ArtifactInfo>
+		<Name>crowdcountingalertcreation</Name>
+		<DisplayName>CrowdCountingAlertCreation</DisplayName>
+		<Description>AI Service for Crowd Counting Alert Creation</Description>
+		<Module_Name>Data Factory</Module_Name>
+		<Component>Pre-processing</Component>
+		<AIServiceVersion>1</AIServiceVersion>
+		<EnvironmentConfig>Env.config</EnvironmentConfig>
+		<ServiceConfig>Service.config</ServiceConfig>
+		<InputPayLoad>input.json</InputPayLoad>
+		<OutputResponse>output.json</OutputResponse>
+		<Feedback>feedback.json</Feedback>
+		<metainfo>
+            <menus>
+                <menu name="Industries">ConsumerGoods,Manufacture,Finance,Health</menu>
+                <menu name="Collections">Azure,microsoft</menu>
+            </menus>
+            <text name="keywords">retail,roi,finance</text>
+            <inference_task></inference_task>
+            <image_url></image_url>
+            <domain_image_url></domain_image_url>
+            <modeltype></modeltype>
+            <contenttype></contenttype>
+            <providersource></providersource>
+            <modelname></modelname>
+            <basemodel></basemodel>
+            <version></version>
+        </metainfo>	
+	</ArtifactInfo>
+	<Configuration>
+		<Deployment type="Algo" technology="OnPrem" route="/verity/visionai/count_crowd" cluster="shared">
+			<DevSize DR="yes">small</DevSize>
+			<QaSize DR="yes">medium</QaSize>
+			<StagingSize DR="yes">medium</StagingSize>
+			<ProdSize DR="yes">large</ProdSize>
+		</Deployment>
+		<DBServices>
+			<DBService type="SQL" technology="AzureSQL">
+				<DevSize DR="Yes">small</DevSize>
+				<QaSize DR="Yes">Medium</QaSize>
+				<StagingSize DR="No">Medium </StagingSize>
+				<ProdSize DR="No">Medium </ProdSize>
+			</DBService>
+		</DBServices>
+		<Others>
+			<Other type="Vector" technology="AzureSQL">
+				<DevSize DR="No">small </DevSize>
+				<QaSize DR="Yes">Medium </QaSize>
+				<StagingSize DR="No">Medium </StagingSize>
+				<ProdSize DR="Yes">Medium</ProdSize>
+			</Other>
+			<Other type="NoSQL" technology="AzureSQL">
+				<DevSize DR="No">small</DevSize>
+				<QaSize DR="No">Medium </QaSize>
+				<StagingSize DR="Yes">Medium </StagingSize>
+				<ProdSize DR="Yes">Medium </ProdSize>
+			</Other>
+		</Others>
+	</Configuration>
+</Package>

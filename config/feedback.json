@@ -1,0 +1,25 @@
+{
+  "task_id": "scheduler-batch-task-001",
+  "service": "Scheduler",
+  "input": {
+    "parameters": {
+      "schedule_mode": "interval",
+      "interval_minutes": "5",
+      "allowed_hours": "5,12,21",
+      "max_runtime_seconds": "600"
+    },
+    "additional_details": "scheduler for Vision AI frame annotation with bounding boxes across multiple exchanges. Consumes frames from RabbitMQ, annotates with crowd counting and perimeter breach detections, uploads to MinIO."
+  },
+  "feedback": {
+    "comments": "",
+    "adjustments": {
+      "adjustment_1": "",
+      "adjustment_2": ""
+    }
+  },
+  "guidelines_followed": true,
+  "reviewer_details": {
+    "reviewer_name": "",
+    "review_date": ""
+  }
+}

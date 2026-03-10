@@ -1,0 +1,61 @@
+{
+  "input_payload": {
+    "app_id": {
+      "value": "",
+      "data_type": "string",
+      "is_mandatory": "Y",
+      "default_value": "",
+      "allowed_values": [],
+      "source_from": "runtime"
+    },
+
+    "device_id": {
+      "value": "",
+      "data_type": "string",
+      "is_mandatory": "Y",
+      "default_value": "",
+      "allowed_values": [],
+      "source_from": "runtime"
+    },
+
+    "frame_number": {
+      "value": "",
+      "data_type": "string",
+      "is_mandatory": "Y",
+      "default_value": "0",
+      "allowed_values": [],
+      "source_from": "runtime"
+    },
+
+    "frame_base64": {
+      "value": "",
+      "data_type": "string",
+      "is_mandatory": "Y",
+      "default_value": "",
+      "allowed_values": [],
+      "source_from": "runtime"
+    },
+
+    "frame_readtime_utc": {
+      "value": "",
+      "data_type": "string",
+      "is_mandatory": "N",
+      "default_value": "",
+      "allowed_values": [],
+      "source_from": "runtime"
+    },
+
+    "objects": {
+      "value": [],
+      "data_type": "list",
+      "is_mandatory": "N",
+      "default_value": [],
+      "allowed_values": [],
+      "source_from": "runtime"
+    }
+  },
+
+  "payload_setup": {
+    "input_parameters": []
+  }
+}
